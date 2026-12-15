@@ -1,0 +1,41 @@
+/* aethranel.com: the one stylesheet for the public site (home + privacy).
+   No outside fonts, scripts or trackers on purpose: the privacy page promises
+   "no tracking", so the site itself loads nothing from anyone else. */
+:root {
+  --night: #141428;
+  --ink: #e9e6f5;
+  --soft: #b9b4d6;
+  --moon: #f3e6b8;
+  --line: #2c2b4d;
+  --link: #c9b8ff;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at top, #24234a 0%, var(--night) 60%);
+  background-color: var(--night);
+  color: var(--ink);
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+a { color: var(--link); }
+h1, h2 { font-weight: normal; letter-spacing: 0.02em; }
+h1 { font-size: 2.4rem; margin: 0.5rem 0 0.25rem; }
+h2 { font-size: 1.3rem; margin: 2rem 0 0.5rem; color: var(--moon); }
+p, li { font-size: 1.05rem; }
+.lede { color: var(--soft); font-size: 1.15rem; }
+.moon {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff8dc, var(--moon) 55%, #d9c27a);
+  box-shadow: 0 0 40px rgba(243, 230, 184, 0.35);
+}
+.card {
+  border: 1px solid var(--line); border-radius: 14px;
+  padding: 1rem 1.25rem; margin: 1.5rem 0; background: rgba(255, 255, 255, 0.03);
+}
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.95rem; }
+footer a { margin-right: 1rem; }
+.small { color: var(--soft); font-size: 0.95rem; }
