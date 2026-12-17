@@ -16,7 +16,7 @@
     <p><a href="index.html">&larr; Aethranel</a></p>
     <h1>Privacy</h1>
     <p class="lede">How your information is handled in the Aethranel beta.</p>
-    <p class="small">Last updated: 15 December 2026</p>
+    <p class="small">Last updated: 17 December 2026</p>
 
     <h2>Where this applies</h2>
     <p>The Aethranel test app on iPhone and iPad (through Apple's TestFlight) and the Aethranel beta website. Aethranel is for adults aged 18 and over.</p>
@@ -34,13 +34,42 @@
     <p>If you play a companion's voice message or call, the words of their reply are sent through our server to ElevenLabs, which turns them into speech. Our server does not keep the words. ElevenLabs handles them under its own <a href="https://elevenlabs.io/privacy-policy">privacy policy</a>.</p>
 
     <h2>Speaking to the app</h2>
-    <p>If you dictate a message, your phone's own speech recognition (Apple's) turns it into text before anything reaches us.</p>
+    <p>When you talk instead of typing, your phone turns your speech into text. It does this on the phone itself where it can. Where it can't, Apple's or Google's own speech service does it, under their terms. We never record you, and the sound never comes to us.</p>
 
     <h2>What our beta server records</h2>
-    <p>Your tester name, how many messages you've sent, and the size and cost of each request, so we can stay within the beta budget. Never the words.</p>
+    <p>Your tester name, how many messages you've sent, what kind of request each one was (for example "a group chat" or "a game"), and its size and cost. We use this to stay within the beta budget. We never record the words.</p>
 
-    <h2>Signing in with email</h2>
-    <p>Only once it is switched on: if you sign in with an email code, your email address and an account number are kept by our account service, Supabase, in London. Your chats and memories are never stored there.</p>
+    <h2>Signing in</h2>
+    <p>If you sign in with an email code, a company called Resend delivers the code to you. If you sign in with Apple or Google, they tell us an email address for you; Apple lets you hide your real one. Either way, our account service, Supabase, keeps your email address and an account number, in London. Your chats and memories are never stored there.</p>
+
+    <h2>Your calendars (only if you connect one)</h2>
+    <ul>
+      <li><strong>Where your events are saved:</strong> only on your phone. We don't keep a copy. If you connect a calendar by pasting its web link, our server fetches it for your phone and keeps neither the link nor the events.</li>
+      <li><strong>Who else sees them:</strong> your companions know what's coming up, so they can help you plan. To make that work, when you message a companion, the app also sends your coming events (what, when and where) to Anthropic with your message.</li>
+      <li><strong>If you don't want that:</strong> don't connect that calendar, or disconnect it at any time in the app.</li>
+      <li><strong>Changes:</strong> if you ask it to, the app can add your Aethranel events to one of your calendars. It never changes events that were made somewhere else.</li>
+    </ul>
+
+    <h2>Your health readings (only if you turn them on)</h2>
+    <ul>
+      <li><strong>What the app reads:</strong> only the kinds you turn on, such as resting heart rate, sleep, period days or meals, from your phone's health app or your watch.</li>
+      <li><strong>Where they are saved:</strong> only on your phone. We don't keep a copy.</li>
+      <li><strong>Who else sees them:</strong> when a reading could help with a reply, for example when you're talking about your health or you're unwell, the app may send it to Anthropic with your message.</li>
+      <li><strong>If you don't want that:</strong> leave that kind turned off.</li>
+      <li><strong>Your heart rate during exercise</strong> is only shown on the screen. It isn't saved or sent to anyone.</li>
+    </ul>
+
+    <h2>Backups you choose to make</h2>
+    <p>You can save a locked copy of your chats and memories in your own Google Drive or your own iCloud. It goes straight there from your phone, never through us. It only opens with your passphrase or your recovery code, which we never have, so we can't read it.</p>
+
+    <h2>Siri, widgets and your watch</h2>
+    <p>These work while the app is closed, so the app leaves them a small note on your phone and watch with only what they need, such as your next medicine, your next event or your shopping list. You choose what goes in it. The note is not covered by the app's own lock, so someone holding your unlocked phone could see it. It is never sent to us.</p>
+
+    <h2>Messages that arrive while the app is closed</h2>
+    <p>Some messages from companions are written ahead of time. They wait on your phone until it's time to show them.</p>
+
+    <h2>Reporting a reply</h2>
+    <p>If you report something a companion wrote, we receive the reason you picked, which companion it was, any note you add, and your tester code, the app version and the time. The words of the reply are included unless you untick that box. Nothing else from your chat is sent.</p>
 
     <h2>TestFlight</h2>
     <p>If you test the iPhone or iPad app, Apple's TestFlight may share crash reports and any feedback or screenshots you send through TestFlight with us, under Apple's own privacy policy.</p>
@@ -56,8 +85,10 @@
       <li>Anthropic: writes the replies (United States)</li>
       <li>ElevenLabs: companion voices</li>
       <li>Netlify: our beta server and feedback notes</li>
-      <li>Supabase: accounts, in London, once email sign-in is on</li>
-      <li>Apple: TestFlight</li>
+      <li>Supabase: accounts, in London</li>
+      <li>Resend: delivers sign-in codes</li>
+      <li>Apple: TestFlight and, if you use them, speech to text, sign-in and your own iCloud</li>
+      <li>Google: if you use them, speech to text on Android, sign-in and your own Google Drive</li>
       <li>Google Fonts: the app loads some of its typefaces from Google's font service, which sees your device's internet address when it does (never your chats). We plan to stop this by building the typefaces into the app.</li>
     </ul>
     <p>Some of these companies handle information outside the UK, under their own published data protection terms. Write to us if you'd like details of the safeguards used.</p>
